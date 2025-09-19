@@ -1,0 +1,24 @@
+# Minimum Python version: 3.8+
+
+# Web framework for API server
+flask>=2.3.0
+flask-cors>=4.0.0
+
+# Computer vision library with face detection/recognition models
+opencv-python>=4.8.0
+
+# Numerical computing and array operations
+numpy>=1.24.0
+
+# HTTP utilities and file handling
+werkzeug>=2.3.0
+requests>=2.31.0
+
+# Timezone handling
+pytz>=2024.1
+
+# PostgreSQL database adapter
+psycopg2-binary>=2.9.0
+
+# Package version checking for diagnostics
+packaging>=21.0
